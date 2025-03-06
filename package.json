@@ -1,0 +1,21 @@
+{
+  "name": "sigil-hook",
+  "version": "0.1.0",
+  "description": "Timing-safe webhook signature helpers for agent integrations.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "keywords": ["hmac", "webhooks", "agents", "crypto"],
+  "author": "CryptiqCO",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
