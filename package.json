@@ -1,7 +1,7 @@
-{
+﻿{
   "name": "sigil-hook",
   "version": "0.1.0",
-  "description": "Timing-safe webhook signature helpers for agent integrations.",
+  "description": "Timing-safe SHA-256 webhook helpers for agent integrations.",
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -19,3 +19,4 @@
     "node": ">=20"
   }
 }
+
