@@ -1,6 +1,6 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
+﻿import { createHmac, timingSafeEqual } from "node:crypto";
 
-/** Compute SHA-256 HMAC as lowercase hex. */
+/** Compute SHA-256 HMAC as lowercase hex for vendors that ship raw digests. */
 export function hexHmacSha256(secret: string, body: Buffer): string {
   return createHmac("sha256", secret).update(body).digest("hex");
 }
@@ -18,3 +18,4 @@ export function verifyHexWebhook(secret: string, rawBody: Buffer, signatureHex: 
   const expected = hexHmacSha256(secret, rawBody);
   return timingSafeHexEqual(expected, signatureHex);
 }
+
