@@ -9,3 +9,7 @@ import { verifyHexWebhook } from "./verify.js";
 
 verifyHexWebhook(secret, rawBody, signatureHex);
 ```
+
+## Threat model
+
+Assume secrets live outside revision control and callers never log raw bodies alongside signatures.
