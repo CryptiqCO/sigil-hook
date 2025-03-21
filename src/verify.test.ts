@@ -22,3 +22,7 @@ describe("sigil-hook", () => {
     expect(verifyHexWebhook(secret, tampered, sig)).toBe(false);
   });
 });
+
+test("helper rejects subtly different hex lengths", () => {
+  expect(timingSafeHexEqual("aa", "aaa")).toBe(false);
+});
