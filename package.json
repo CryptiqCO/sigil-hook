@@ -7,7 +7,7 @@
     "build": "tsc -p tsconfig.json",
     "test": "vitest run"
   },
-  "keywords": ["hmac", "webhooks", "agents", "crypto"],
+  "keywords": ["hmac", "webhooks", "agents", "crypto", "timing-safe"],
   "author": "CryptiqCO",
   "license": "MIT",
   "devDependencies": {
@@ -19,4 +19,5 @@
     "node": ">=20"
   }
 }
+
 
