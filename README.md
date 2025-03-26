@@ -14,3 +14,5 @@ verifyHexWebhook(secret, rawBody, signatureHex);
 
 Assume secrets live outside revision control and callers never log raw bodies alongside signatures.
 
+
+See Node.js [`crypto.timingSafeEqual`](https://nodejs.org/api/crypto.html) for upstream guarantees.
