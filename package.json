@@ -1,6 +1,6 @@
 ﻿{
   "name": "sigil-hook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Timing-safe SHA-256 webhook helpers for agent integrations.",
   "type": "module",
   "scripts": {
@@ -19,5 +19,6 @@
     "node": ">=20"
   }
 }
+
 
 
